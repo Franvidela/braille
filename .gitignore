@@ -1,0 +1,14 @@
+# Android build outputs y secretos
+**/build/
+**/.gradle/
+**/local.properties
+**/keystore.properties
+**/*.keystore
+**/*.jks
+*.apk
+*.idsig
+
+# Site regenerable
+site/
+work_*
+__pycache__/
